@@ -55,21 +55,15 @@ These visualizations help understand student performance and relationships betwe
 ```text
 Data-Cleaning-Visualization/
 │
-├── data/
-│   └── StudentsPerformance.csv
-│
-├── output/
-│   └── cleaned_students_performance.csv
-│
-├── visualizations/
-│   ├── math_score_distribution.png
-│   ├── average_subject_scores.png
-│   ├── gender_score_comparison.png
-│   ├── lunch_score_comparison.png
-│   └── correlation_heatmap.png
-│
+├── StudentsPerformance.csv
+├── cleaned_students_performance.csv
 ├── data_cleaning.py
-└── README.md
+├── README.md
+├── average_subject_scores.png
+├── correlation_heatmap.png
+├── gender_score_comparison.png
+├── lunch_score_comparison.png
+└── math_score_distribution.png
 ```
 
 ## 7. How to Run the Project
